@@ -1,96 +1,106 @@
 # OWASP Juice Shop – Web Application VAPT
 
-## Overview
+## 1. Overview
 
-This section contains 10 practical Web Application Vulnerability Assessment and Penetration Testing (VAPT) projects conducted against OWASP Juice Shop, an intentionally vulnerable web application developed by OWASP.
+This project documents a structured Web Application Vulnerability Assessment and Penetration Testing (VAPT) of OWASP Juice Shop, an intentionally vulnerable web application maintained by OWASP.
 
-The objective is to understand real-world web application security testing methodologies, identify potential security weaknesses, validate security controls, and document findings with appropriate remediation recommendations.
+The assessment focuses on identifying, analyzing, and validating web application security weaknesses through manual and tool-assisted testing.
 
-All assessments are performed within a controlled local lab environment for educational purposes.
+The testing methodology is primarily based on the OWASP Web Security Testing Guide (WSTG), with relevant vulnerability categories mapped to the OWASP Top 10.
 
-## Assessment Objectives
+**Target Application:** OWASP Juice Shop  
+**Environment:** Local Lab  
+**Assessment Type:** Web Application VAPT  
+**Testing Approach:** Manual and Automated  
+**Methodology:** OWASP WSTG  
+**Risk Classification:** OWASP Top 10
 
-- Understand web application architecture and functionality.
+## 2. Assessment Objectives
+
+- Understand application architecture and functionality.
 - Identify application entry points and attack surfaces.
-- Evaluate authentication and session management mechanisms.
-- Assess authorization and access control implementations.
-- Test for common web application vulnerabilities.
-- Perform manual and automated security assessments.
-- Analyze application behavior through HTTP requests and responses.
-- Document findings with evidence and remediation recommendations.
+- Evaluate authentication and session management.
+- Assess authorization and access control mechanisms.
+- Identify common web application vulnerabilities.
+- Validate security weaknesses through controlled testing.
+- Analyze potential security impact.
+- Provide remediation recommendations.
 
-## Projects & Assessment Areas
+## 3. Testing Standards and References
 
-| No. | Project | Assessment Focus |
-|---|---|---|
-| 01 | Reconnaissance & Application Mapping | Application discovery, mapping and attack surface identification |
-| 02 | Authentication Security Assessment | Login security, authentication controls and password-related weaknesses |
-| 03 | Session Management Assessment | Session handling, cookies and session security |
-| 04 | Authorization & Access Control | Access restrictions and privilege enforcement |
-| 05 | IDOR / BOLA Assessment | Object-level authorization and unauthorized data access |
-| 06 | Injection Security Assessment | Injection vulnerabilities and input handling |
-| 07 | Cross-Site Scripting (XSS) Assessment | Client-side input handling and output encoding |
-| 08 | CSRF & Security Configuration | Request integrity and security-related configuration |
-| 09 | File Upload Security Assessment | File validation and upload security controls |
-| 10 | Business Logic & Workflow Assessment | Application workflows and business rule enforcement |
-
-## Tools & Technologies
-
-The following tools may be used depending on the assessment requirements:
-
-| Tool | Purpose |
+| Standard | Purpose |
 |---|---|
-| Burp Suite | HTTP interception and manual security testing |
-| OWASP ZAP | Automated web application scanning |
-| Firefox Developer Tools | Browser inspection and debugging |
-| Kali Linux | Security testing environment |
-| Nmap | Authorized network and service discovery |
-| SQLmap | SQL injection assessment in the lab |
+| OWASP WSTG | Primary testing methodology |
+| OWASP Top 10 | Security risk classification |
+| OWASP ASVS | Additional security verification reference, where relevant |
 
-## Assessment Methodology
+## 4. Assessment Projects
 
-Each project follows a structured testing approach:
+| No. | Assessment Area | Primary WSTG Mapping |
+|---|---|---|
+| 01 | Reconnaissance & Application Mapping | WSTG-INFO |
+| 02 | Authentication Security Assessment | WSTG-ATHN |
+| 03 | Session Management Assessment | WSTG-SESS |
+| 04 | Authorization & Access Control | WSTG-ATHZ |
+| 05 | IDOR / BOLA Assessment | WSTG-ATHZ |
+| 06 | Injection Security Assessment | WSTG-INPV |
+| 07 | Cross-Site Scripting Assessment | WSTG-CLNT |
+| 08 | CSRF & Security Configuration | WSTG-SESS / WSTG-CONF |
+| 09 | File Upload Security Assessment | WSTG-BUSL / WSTG-INPV |
+| 10 | Business Logic & Workflow Assessment | WSTG-BUSL |
 
-1. Define the assessment objective.
-2. Understand the relevant application functionality.
-3. Identify potential security risks.
-4. Prepare test cases.
-5. Perform manual and tool-assisted testing.
-6. Analyze application responses.
-7. Validate observations and potential vulnerabilities.
-8. Capture supporting evidence.
-9. Evaluate impact and risk.
-10. Document remediation recommendations.
+*Mappings are indicative. Individual test cases will use the most relevant WSTG test identifiers.*
 
-## Documentation Format
+## 5. Tools and Technologies
 
-Every project will include:
+- Burp Suite Community
+- OWASP ZAP
+- Firefox Developer Tools
+- Kali Linux
+- Nmap (where relevant to the authorized lab scope)
+- Wireshark (where relevant)
 
-- Objective
-- Scope
-- Prerequisites
+## 6. Assessment Process
+
+Each project will follow these stages:
+
+1. Define assessment scope and objectives.
+2. Understand application functionality.
+3. Identify relevant security requirements.
+4. Prepare test cases based on WSTG.
+5. Perform manual and automated testing.
+6. Analyze and validate observations.
+7. Collect supporting evidence.
+8. Assess risk and potential impact.
+9. Recommend remediation.
+10. Document assessment results.
+
+## 7. Individual Assessment Documentation
+
+Each project will contain:
+
+- Assessment objective
+- Scope and prerequisites
 - Technical background
-- Testing methodology
-- Test cases
+- WSTG references
+- OWASP Top 10 mapping, where applicable
+- Test cases and methodology
 - Tools used
-- Expected results
-- Actual results
+- Expected and actual results
 - Evidence and screenshots
-- Findings and risk assessment
+- Validated findings
+- Risk assessment
 - Remediation recommendations
-- References
 
-## References
+## 8. References
 
 - [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/)
 - [OWASP Top 10](https://owasp.org/www-project-top-ten/)
 - [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/)
-- [PortSwigger Web Security Academy](https://portswigger.net/web-security)
+- [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/)
 
-## Disclaimer
+## 9. Disclaimer
 
-This project is intended strictly for educational purposes and authorized security testing.
+This project is intended for educational purposes and authorized security testing only. All assessments are performed against a controlled local instance of OWASP Juice Shop.
 
-All assessments are performed against the intentionally vulnerable OWASP Juice Shop application in a controlled lab environment.
-
-Results will be documented based on actual testing and verified observations. No vulnerabilities or findings will be fabricated.
+All findings will be based on actual testing and verified observations. No vulnerabilities or results will be fabricated.
