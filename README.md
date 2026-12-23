@@ -8,7 +8,7 @@ This repository documents hands-on security assessments performed in controlled 
 
 The objective of this project is to build practical experience in web application penetration testing through structured assessments, evidence collection, vulnerability analysis, and professional reporting.
 
-The project currently focuses on:
+This project currently focuses on:
 
 - **Application 1:** OWASP Juice Shop
 - **Environment:** Kali Linux with Docker
@@ -32,13 +32,18 @@ The project currently focuses on:
 Web-Application-VAPT-Lab/
 │
 ├── 01-OWASP-Juice-Shop/
-│   ├── 01-Footprinting/
-│   ├── 02-Scanning/
-│   ├── 03-Enumeration/
-│   ├── 04-Vulnerability-Analysis/
-│   ├── 05-Exploitation/
-│   ├── 06-Post-Exploitation/
-│   └── 07-Reporting/
+│   ├── 01-Information-Gathering/
+│   ├── 02-Configuration-and-Deployment/
+│   ├── 03-Identity-Management/
+│   ├── 04-Authentication/
+│   ├── 05-Authorization/
+│   ├── 06-Session-Management/
+│   ├── 07-Input-Validation/
+│   ├── 08-Error-Handling/
+│   ├── 09-Weak-Cryptography/
+│   ├── 10-Business-Logic/
+│   ├── 11-Client-Side-Testing/
+│   └── 12-API-Testing/
 │
 ├── 02-Second-Application/
 │   ├── Assessments/
@@ -56,17 +61,19 @@ Web-Application-VAPT-Lab/
 
 ## Assessment Methodology
 
-Each assessment follows a structured workflow:
+Each web application assessment follows a structured seven-phase penetration testing workflow:
 
 | Phase | Activities |
 |---|---|
-| Footprinting | Understand application structure and exposed information |
-| Scanning | Review application responses and security configurations |
-| Enumeration | Map functionality, inputs, roles, and endpoints |
-| Vulnerability Analysis | Identify potential security weaknesses |
-| Validation | Verify findings safely in the controlled lab |
-| Impact Assessment | Understand the potential security implications |
-| Reporting | Document evidence, severity, and remediation |
+| **1. Footprinting** | Identify the application's technologies, architecture, entry points, and publicly exposed information. |
+| **2. Scanning** | Perform automated security scans and review application responses, configurations, and potential weaknesses. |
+| **3. Enumeration** | Map application functionality, endpoints, parameters, user roles, and available resources. |
+| **4. Vulnerability Analysis** | Analyze discovered information and identify potential security weaknesses using the OWASP WSTG methodology. |
+| **5. Exploitation** | Safely validate identified vulnerabilities within the authorized lab environment to understand their impact. |
+| **6. Post-Exploitation** | Assess the security implications of validated findings, including potential exposure of data or access beyond intended permissions. |
+| **7. Reporting** | Document findings with supporting evidence, risk ratings, impact analysis, and remediation recommendations. |
+
+Each phase is documented with relevant test cases from the assessment tracker to maintain a structured and repeatable testing process.
 
 ## Tools & Technologies
 
@@ -82,7 +89,7 @@ Each assessment follows a structured workflow:
 
 ## Assessment Documentation
 
-Each completed test will include:
+Each test case will include:
 
 1. Test ID and title
 2. Objective and scope
